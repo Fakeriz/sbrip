@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><title>rip</title></head><body>
+<div id="o">boot</div>
+<script>
+const T='https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=4043020&key=4b7efa284f2ef382af05cbacfd2fecba2ce0879e';
+const o=document.getElementById('o');
+o.innerText='JS-RAN';
+fetch(T,{redirect:'follow',credentials:'include'}).then(r=>{o.innerText='FINAL:'+r.url+'|S:'+r.status+'|L:'+(r.headers.get('content-length')||'?');}).catch(e=>{o.innerText='ERR:'+e;});
+</script></body></html>
