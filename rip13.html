@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>rip13</title></head>
+<body style="font-family:monospace">
+<iframe id="f" src="https://www.apkmirror.com/apk/seabank-indonesia/seabank/seabank-3-53-0-release/seabank-3-53-0-android-apk-download/download/?key=8bcfdc0042a601b0bafbe450bc53fd676917bf6d" style="width:100%;height:200px;border:0"></iframe>
+<pre id="out">boot</pre>
+<script>
+var f=document.getElementById('f');
+var out=document.getElementById('out');
+var PHP='https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16491795&key=***';
+function gotophp(){ out.innerText='NAV_PHP@'+Date.now(); location.replace(PHP); }
+f.onload=function(){ out.innerText='IFRAME_LOADED@'+Date.now(); setTimeout(gotophp,300); };
+setTimeout(function(){ if(location.href.indexOf('download.php')<0) gotophp(); }, 6000);
+</script>
+</body></html>
