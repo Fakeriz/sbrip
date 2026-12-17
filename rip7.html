@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><title>rip6</title></head><body>
+<div id="o">boot</div>
+<script>
+var q = new URLSearchParams(location.search);
+var id = q.get('id') || '16491795';
+var key = q.get('key');
+var T = 'https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=' + id + '&key=*** + key;
+var o = document.getElementById('o');
+o.innerText = 'FETCHING ' + id;
+fetch(T, {mode:'no-cors', redirect:'follow', credentials:'include'}).then(function(r){
+  o.innerText += '|RESOLVED type=' + r.type + ' url=' + r.url;
+  dump();
+}).catch(function(e){ o.innerText += '|ERR ' + e; dump(); });
+function dump(){
+  var ents = performance.getEntriesByType('resource');
+  var names = ents.map(function(x){ return x.name; });
+  o.innerText += '|ENTRIES:' + names.join(' ## ');
+  document.title = 'DUMPED ' + names.length;
+}
+setTimeout(dump, 6000);
+</script></body></html>
